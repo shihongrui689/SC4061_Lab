@@ -1,0 +1,13 @@
+﻿image,method,error_pixels_reduced,relative_error_reduction
+document01,Corrected Niblack fixed,-480,-0.016292172968569683
+document01,Corrected Niblack tuned,-480,-0.016292172968569683
+document01,Sauvola tuned,19746,0.6702192654945354
+document02,Corrected Niblack fixed,-1739,-0.09842653384650216
+document02,Corrected Niblack tuned,-791,-0.044770206022187
+document02,Sauvola tuned,8481,0.4800203758206928
+document03,Corrected Niblack fixed,-15197,-0.6055064148537732
+document03,Corrected Niblack tuned,-15197,-0.6055064148537732
+document03,Sauvola tuned,14868,0.5923978006215634
+document04,Corrected Niblack fixed,-5324,-0.3128084606345476
+document04,Corrected Niblack tuned,-5324,-0.3128084606345476
+document04,Sauvola tuned,7240,0.42538190364277323
